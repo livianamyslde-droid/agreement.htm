@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Confidential Membership Trading Agreement</title>
+<style>
+    body {font-family: "Segoe UI", sans-serif; background:#0f1115; color:#d6d7db; margin:0; padding:40px;}
+    .container {max-width:850px;margin:auto;background:#15181e;padding:40px;border-radius:12px;box-shadow:0 0 20px rgba(0,0,0,.5);}
+    h1 {color:#4da1ff;text-align:center;font-size:28px;margin-bottom:10px;font-weight:600;}
+    h2 {color:#4da1ff;font-size:20px;margin-top:30px;}
+    p {line-height:1.75;font-size:15px;}
+    .sign-box {margin-top:32px;background:#1d212a;padding:25px;border-radius:8px;}
+    input {width:100%;padding:12px;border-radius:6px;border:none;margin-bottom:15px;font-size:15px;}
+    button {width:100%;padding:14px;font-size:16px;background:#4da1ff;color:#fff;border:none;border-radius:6px;cursor:pointer;font-weight:600;}
+    button:hover {background:#63aefe;}
+    .footer{text-align:center;color:#6f737a;font-size:13px;margin-top:30px;}
+    #success {color:#28ff8b;font-weight:bold;text-align:center;margin-top:15px;font-size:17px;display:none;}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Confidential Membership Trading Agreement</h1>
+
+<p>This Agreement is established between **The Analyst (Service Provider)** and **The Member (Client)** for the purpose of receiving trading signals, strategic guidance, and investment insights related to U.S. stock markets.</p>
+
+<h2>1. Confidentiality Terms</h2>
+<p>All trading signals, portfolio strategies, research materials, and insider forecasts provided to members are strictly confidential and may not be distributed, shared, forwarded, sold, or publicly disclosed without written authorization.</p>
+<p>Unauthorized disclosure will result in membership termination and may incur legal action involving financial restitution for damages caused.</p>
+
+<h2>2. Risk & Loss Acknowledgment</h2>
+<p>The member acknowledges that financial markets involve uncertainty and volatility, and past returns do not guarantee future results. The service provider is not liable for unexpected market fluctuations, losses, or unforeseen global risk events.</p>
+
+<h2>3. Intellectual Property Protection</h2>
+<p>Trading signals and analysis models remain exclusive intellectual property. Reproduction, resale or algorithm extraction is prohibited.</p>
+
+<h2>4. Electronic Signature Confirmation</h2>
+<p>By signing below, the member certifies full agreement, voluntary participation, and understanding of all confidentiality and trading risk terms.</p>
+
+<div class="sign-box">
+    <label>🖊 Signature (Full Name Required)</label>
+    <input type="text" id="name" placeholder="Enter Full Name Here">
+    <button onclick="signAgreement()">Confirm & Sign Agreement</button>
+    <p id="success">✔ Agreement Signed Successfully — Thank You</p>
+</div>
+
+<div class="footer">© Confidential Membership Program — Private Trading Network</div>
+</div>
+
+<script>
+function signAgreement(){
+    const name = document.getElementById('name').value.trim();
+    if(name.length < 3){
+        alert("Please enter your full signature name to submit.");
+        return;
+    }
+    document.getElementById('success').style.display="block";
+}
+</script>
+</body>
+</html>
